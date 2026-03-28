@@ -1,16 +1,39 @@
-# React + Vite
+# MedMom 🩺
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+AI-powered pediatric triage assistant for parents. Describe your child's symptoms, upload a photo of a rash or skin condition, and get an instant structured response — urgency level, possible causes, weight-based medication dosage guidance, and a read-aloud audio summary powered by MiniMax API.
 
-Currently, two official plugins are available:
+## Live App
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🔗 [medmom.vercel.app](https://medmom.vercel.app)
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Symptom input with quick-select chips (Fever, Rash, Cough, and more)
+- Photo upload or camera capture for rash and skin analysis
+- AI triage response with GREEN / YELLOW / RED urgency levels
+- Weight-based acetaminophen and ibuprofen dosage guidance
+- MiniMax TTS reads the response aloud in a calm voice
+- Copy or share a plain-text summary directly with your doctor
+- Full symptom history log stored locally
+- Works as a PWA — add to home screen on any device
 
-## Expanding the ESLint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React + Vite
+- MiniMax API (multimodal chat completion + TTS)
+- Deployed on Vercel
+
+## Getting Started
+```bash
+npm install
+npm run dev
+```
+
+Add your MiniMax API key to a `.env` file:
+```
+VITE_MINIMAX_API_KEY=your_key_here
+```
+
+## Disclaimer
+
+MedMom is not a substitute for professional medical advice. Always consult your pediatrician for a definitive diagnosis.
